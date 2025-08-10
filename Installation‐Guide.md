@@ -10,7 +10,7 @@
 ```bash
 git clone https://github.com/C-dan93/oil-price-analysis-uk.git
 cd oil-price-analysis-uk
-
+```
 ## 2. Install Dependencies
 
 pip install -r requirements.txt
