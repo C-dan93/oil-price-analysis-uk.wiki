@@ -13,7 +13,9 @@ cd oil-price-analysis-uk
 ```
 ## 2. Install Dependencies
 
+```bash
 pip install -r requirements.txt
+```
 
 Required libraries will be automatically installed:
 * azure-storage-blob
