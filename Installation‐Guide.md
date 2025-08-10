@@ -13,8 +13,9 @@ cd oil-price-analysis-uk
 ```
 ## 2. Install Dependencies
 
+```bash
 pip install -r requirements.txt
-
+```
 Required libraries will be automatically installed:
 * azure-storage-blob
 * pandas
@@ -28,14 +29,20 @@ Required libraries will be automatically installed:
 * Copy .env.example to .env
 * Add your connection string:
 
+```
 AZURE_CONNECTION_STRING=your_connection_string_here
+```
 
 ## 4. Test Your Setup
 
+```bash
 python src/azure_connection.py
+```
 
 You should see: ✅ Connection successful!
 
 ## 5. Run the Analysis
 
+```bash
 python src/data_integration_with_real_co2.py
+```
